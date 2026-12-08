@@ -1,10 +1,8 @@
 # Lab 03 Exercise 1: Pixel Brightness Checker
 def count_bright_spots(pixels):
     count = 0
-    pixels: [100, 120, 200, 150, 180, 160, 140]
     for i in range(1, len(pixels) - 1):
-        if pixels[i] > pixels[i-1]:
-        if pixels[i] > pixels[i + 1]:
+        if pixels[i] > pixels[i-1] and pixels[i] > pixels[i + 1]:
             count += 1
 
-        return count
+    return count

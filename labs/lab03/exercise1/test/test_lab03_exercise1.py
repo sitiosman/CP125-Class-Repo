@@ -116,7 +116,7 @@ def test_function(name, args, expected):
         if uses_input(error):
             pytest.fail(f"{name} uses input() - remove it, the values come from the parameters")
         pytest.fail(f"{context} -> the function crashed: {type(error).__name__}: {error}")
-    if printed.getvalue().strip():
+    if printed.getvalue():
         pytest.fail(f"{name} prints something - it should give its answer back with return, not print it")
     hint = " (did you forget to return the result?)" if actual is None else ""
     assert same(actual, expected), f"{context} -> expected {expected!r} but got {actual!r}{hint}"
