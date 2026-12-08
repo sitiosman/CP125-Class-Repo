@@ -16,9 +16,11 @@ def did_overtake(checkpoint1, checkpoint2, car1, car2):
         return True
 
     if post1_before < post2_before and post1_after > post2_after:
-        return False
+         return False
 
-    return post1_before < post2_before and post1_after > post2_after
+    return post1_before > post2_before and post1_after < post2_after
+
+  
 
    
     
